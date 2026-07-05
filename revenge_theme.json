@@ -1,0 +1,32 @@
+{
+  "name": "Trans Pride Revenge Theme",
+  "description": "Ein helles Design basierend auf der Transgender-Flagge für den Revenge Client.",
+  "authors": [
+    {
+      "name": "DeinName",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_MOBILE_PRIMARY": ["#5BCEFA", "#5BCEFA"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#F5A9B8", "#F5A9B8"],
+    "BACKGROUND_NESTED_FLOATING": ["#FFFFFF", "#FFFFFF"],
+    "CHAT_BACKGROUND": ["#5BCEFA", "#5BCEFA"],
+    
+    "TEXT_NORMAL": ["#FFFFFF", "#FFFFFF"],
+    "TEXT_MUTED": ["#F5A9B8", "#F5A9B8"],
+    "TEXT_LINK": ["#FFFFFF", "#FFFFFF"],
+    
+    "BRAND_EXPERIMENT_500": ["#F5A9B8", "#F5A9B8"],
+    "BRAND_EXPERIMENT_600": ["#5BCEFA", "#5BCEFA"],
+    
+    "BACKGROUND_MENTIONED": ["#FFFFFF33", "#FFFFFF33"],
+    "BACKGROUND_MENTIONED_HOVER": ["#FFFFFF66", "#FFFFFF66"]
+  },
+  "rawColors": {
+    "brand_500": "#F5A9B8",
+    "primary_600": "#5BCEFA",
+    "primary_700": "#F5A9B8"
+  }
+}
